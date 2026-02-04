@@ -4,6 +4,8 @@ canvas.height = window.innerHeight;
 
 let c = canvas.getContext('2d')
 
+window.onresize = () => location.reload()
+
 let mouse = {x: undefined, y: undefined, radius: 60}
 document.addEventListener("mousemove", (e) => {
     console.log("mouse moved")
